@@ -1,0 +1,40 @@
+{
+  "username": "albertolg384",
+  "lang": "es",
+  "accent": "#2f55ff",
+  "hero": {
+    "image": "assets/portrait.png",
+    "label": "Computer Engineer",
+    "first_line": "Alberto",
+    "second_line": "Lillo García",
+    "tagline": "Proactividad y Pasión por la Informática",
+    "link_text": "linkedin.com/in/alberto-lillo-garcia",
+    "link_url": "https://es.linkedin.com/in/alberto-lillo-garcia"
+  },
+  "about": [
+    [
+      "Ahora",
+      "Qué estás haciendo ahora mismo"
+    ],
+    [
+      "Antes",
+      "Experiencia o estudios anteriores"
+    ],
+    [
+      "Stack",
+      "Python · JavaScript · Git"
+    ],
+    [
+      "Logros",
+      "Algo de lo que estés orgulloso"
+    ],
+    [
+      "Ubicación",
+      "España"
+    ],
+    [
+      "Contacto",
+      "tu-web.com"
+    ]
+  ]
+}

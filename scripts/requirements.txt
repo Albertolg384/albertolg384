@@ -1,0 +1,6 @@
+requests>=2.32
+beautifulsoup4>=4.12
+fonttools>=4.50
+brotli>=1.1
+# Only for make_hero_svg.py (run locally when the photo changes):
+pillow>=10.1
