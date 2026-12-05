@@ -17,30 +17,78 @@
       [0.435, 0.668, 0.61, 0.688, 0.08, 0.35]
     ]
   },
-  "about": [
+  "heatmap": {
+    "title": "Cada día, ",
+    "title_italic": "en azul",
+    "label": "Se actualiza a diario"
+  },
+  "tiles": [
+    {
+      "file": "proyectos.svg",
+      "label": "Proyectos",
+      "color": "#2f55ff",
+      "ink": "#ffffff",
+      "value": 3,
+      "decimals": 0,
+      "suffix": "",
+      "word": "proyectos",
+      "text": "Data Warehouse, ETL y XML sobre fútbol y Yahoo Answers.",
+      "url": "https://github.com/albertolg384?tab=repositories"
+    },
+    {
+      "file": "datos.svg",
+      "label": "Datos",
+      "color": "#ef3b2d",
+      "ink": "#ffffff",
+      "value": 4.4,
+      "decimals": 1,
+      "suffix": "M",
+      "word": "registros",
+      "text": "Yahoo Answers y 23.159 partidos, con PostgreSQL, BaseX y XQuery.",
+      "url": "https://github.com/albertolg384/Yahoo-Answers"
+    },
+    {
+      "file": "estudios.svg",
+      "label": "Estudios",
+      "color": "#ffc81a",
+      "ink": "#111111",
+      "value": 4,
+      "decimals": 0,
+      "suffix": "º",
+      "word": "curso",
+      "text": "Ingeniería Informática en la UCLM, Ciudad Real.",
+      "url": "https://es.linkedin.com/in/alberto-lillo-garcia"
+    }
+  ],
+  "coding_title": [
+    "Lo que estoy ",
+    "programando"
+  ],
+  "repos": [
+    {
+      "name": "DW-Transfermarkt",
+      "color": "#2f55ff",
+      "text": "Data Warehouse en PostgreSQL con esquema en constelación (Kimball) y ETL completo sobre Transfermarkt."
+    },
+    {
+      "name": "XML-Fubtol",
+      "color": "#ef3b2d",
+      "text": "Pipeline ETL: del Data Warehouse a XML validado con XSD y cargado en BaseX. 23.159 partidos."
+    },
+    {
+      "name": "Yahoo-Answers",
+      "color": "#ffc81a",
+      "text": "4,4 millones de preguntas (11 GB de XML) analizadas con BaseX, XQuery y XSLT."
+    }
+  ],
+  "links": [
     [
-      "Ahora",
-      "Qué estás haciendo ahora mismo"
+      "linkedin",
+      "https://es.linkedin.com/in/alberto-lillo-garcia"
     ],
     [
-      "Antes",
-      "Experiencia o estudios anteriores"
-    ],
-    [
-      "Stack",
-      "Python · JavaScript · Git"
-    ],
-    [
-      "Logros",
-      "Algo de lo que estés orgulloso"
-    ],
-    [
-      "Ubicación",
-      "España"
-    ],
-    [
-      "Contacto",
-      "tu-web.com"
+      "github",
+      "https://github.com/albertolg384"
     ]
   ]
 }

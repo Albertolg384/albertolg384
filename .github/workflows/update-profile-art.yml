@@ -26,10 +26,15 @@ jobs:
       - name: Fetch contributions
         run: python scripts/fetch_contributions.py
 
-      - name: Render heatmap
-        run: python scripts/render_heatmap_svg.py
+      - name: Render cards
+        run: |
+          python scripts/render_heatmap_svg.py
+          python scripts/render_activity_svg.py
+          python scripts/render_repo_cards.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - uses: stefanzweifel/git-auto-commit-action@v6
         with:
-          commit_message: "chore: refresh contribution heatmap [skip ci]"
-          file_pattern: "data/contributions.json cards/heatmap.svg"
+          commit_message: "chore: refresh profile cards [skip ci]"
+          file_pattern: "data/contributions.json cards/*.svg"
