@@ -3,7 +3,7 @@
      Spacing is baked into the SVGs, so keep this block free of blank lines and keep the cards in
      a row on one line with no spaces between them. -->
 <div align="center">
-<a href="https://es.linkedin.com/in/alberto-lillo-garcia"><img src="./cards/hero.svg" width="100%" alt="Alberto Lillo García. Computer Engineer. Proactividad y Pasión por la Informática." /></a><br>
+<a href="https://es.linkedin.com/in/alberto-lillo-garcia"><img src="./cards/hero.svg?v=2" width="100%" alt="Alberto Lillo García. Computer Engineer. Entiendo cómo funcionan las cosas por dentro para crear software que dé gusto usar." /></a><br>
 <img src="./cards/heatmap.svg" width="100%" alt="Mapa de contribuciones de Alberto, en azul, actualizado a diario" /><br>
 <img src="./cards/activity.svg" width="100%" alt="Contribuciones de los últimos 12 meses por mes, con racha, días con commit y mejor día" /><br>
 <a href="https://albertolg384.github.io/proyectos/"><img src="./cards/proyectos.svg?v=2" width="33.333%" alt="PROYECTOS: 6 proyectos" /></a><a href="https://es.linkedin.com/in/alberto-lillo-garcia"><img src="./cards/logros.svg?v=2" width="33.333%" alt="LOGROS: 2º puesto" /></a><a href="https://es.linkedin.com/in/alberto-lillo-garcia"><img src="./cards/estudios.svg?v=2" width="33.333%" alt="ESTUDIOS: 4º curso" /></a><br>
