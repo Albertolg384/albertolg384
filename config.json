@@ -101,14 +101,11 @@
       "text": "Mi portfolio con Astro y three.js: retrato en partículas y web bilingüe en GitHub Pages."
     },
     {
-      "name": "LaboratorioDistribuidos",
+      "name": "BackUpBPozuelo",
       "color": "#ef3b2d",
-      "text": "Spotifice: sistema distribuido de transmisión multimedia inspirado en Spotify, con ZeroC Ice y Python."
-    },
-    {
-      "name": "DW-Transfermarkt",
-      "color": "#ffc81a",
-      "text": "Data Warehouse en PostgreSQL con esquema en constelación (Kimball) y ETL completo sobre Transfermarkt."
+      "language": "PHP",
+      "url": "https://albertolg384.github.io/proyectos/#bm-pozuelo",
+      "text": "E-commerce con PrestaShop para el Club de Balonmano Pozuelo. Código privado hasta 2027."
     }
   ],
   "links": [

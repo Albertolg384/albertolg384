@@ -6,7 +6,7 @@ import os
 
 import requests
 
-from style import (BODY, CARD_W_GAP, INK, MONO, MUTED, SANS, THIRD, esc, font_css, load_config,
+from style import (BODY, CARD_W_GAP, INK, MONO, MUTED, SANS, W, esc, font_css, load_config,
                    svg_doc, wrap, write_card)
 
 H = 176
@@ -30,7 +30,8 @@ def repo_info(user: str, name: str) -> dict:
 def main() -> None:
     cfg = load_config()
     user = cfg["username"]
-    cw = THIRD - CARD_W_GAP
+    per = W / len(cfg["repos"])  # one row: 3 repos -> thirds, 2 -> halves
+    cw = per - CARD_W_GAP
     for i, repo in enumerate(cfg["repos"]):
         info = repo_info(user, repo["name"])
         lang = info.get("language") or repo.get("language") or ""
@@ -48,7 +49,7 @@ def main() -> None:
                 f'{esc(meta)}</text></g>')
         css = font_css({"sans-semibold": repo["name"], "sans": " ".join(lines), "mono": meta})
         write_card(f'repo-{repo["name"]}.svg',
-                   svg_doc(H, f'{repo["name"]}: {text}', css, body, width=THIRD, card_w=cw))
+                   svg_doc(H, f'{repo["name"]}: {text}', css, body, width=per, card_w=cw))
 
 
 if __name__ == "__main__":
